@@ -5,7 +5,7 @@ The **Ultimate Master Prompt** is a comprehensive, high-precision prompting fram
 
 This document contains two major components:
 
-1. **The Ultimate Master Prompt** → a complete template to generate full research proposals, BRIN-ready documents, funding proposals, academic writeups, and technical project packages.
+1. **The Ultimate Master Prompt** → a complete template to generate full research proposals, funding proposals, academic writeups, and technical project packages.
 2. **The Prompting Playbook** → a meta-guide that teaches how to design world-class prompts using Sofyan Tandungan’s signature prompting style.
 
 Intended for:
